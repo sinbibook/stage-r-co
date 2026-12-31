@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.5.0",
-    "generatedAt": "2026-12-31T03:30:25.375937820Z",
+    "version": "1.6.0",
+    "generatedAt": "2026-12-31T03:52:14.420151138Z",
     "templateType": "trip_j",
     "propertyId": "572dde06-4d70-4210-b401-5417d91d3a85",
     "homepageId": "01a2c098-e607-79f6-8c03-5900ccc070fd"
@@ -22,7 +22,7 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22시 이후 체크인 시 사전문의 필수\n※ 퇴실 시간 이후 1시간당 10,000원 추가 비용 발생(최대 2시간 / 선결제)\n※ 당일 예약 불가",
-    "usageGuide": "[공지사항]\n- 고성 빌라드아야에서 고성 스테이지알로 상호명 변경\n- STAGE2 객실은 4인 기준 금액이며 2인 이용 시 할인 가능\n- 사전 문의 시 2인 할인가 적용 가능\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22시 이후 체크인 시 사전문의 필수\n※ 퇴실 시간 이후 1시간당 10,000원 추가 비용 발생(최대 2시간 / 선결제)\n※ 당일 예약 불가\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n※ 별도 침구 세트 추가 시 1세트 1만원 비용 발생\n\n[부대시설]\n[카페]\n- 운영 시간 09:00~19:00 \n※ 현장 상황에 따라 이용 불가할 수 있음\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 엘리베이터 미보유\n\n- 펜션 바로 옆 가리비 맛집\n- 청간해수욕장 도보 1분 이내\n- 아야진해변 차량 3분\n- 천학정 차량 5분\n- 능파대 차량 7분\n- 속초관광수산시장 차량 17분\n- CU 청간해수욕장점 도보 1분\n- 솔마루마트 차량 1분\n\n[주차장]\n- 주차장 보유\n- 주차 대수: 객실당 1대까지 가능 (여유)\n- 전기차 충전기 미보유\n\n[교통편]\n※ 네비게이션에 아래 주소를 입력해주세요.\n\n- 지번 주소 : 강원 고성군 토성면 청간리 1-2\n- 도로명 주소 : 강원 고성군 토성명 아야진해변길 25\n\n※ 주변 관광지가 가까워요\n1. 청간정 - 차량으로 약 2분거리\n2. 아야진해변 - 차량으로 약 3분거리\n3. 천학정 - 차량으로 약 5분거리\n4. 능파대 - 차량으로 약 7분거리\n5. 화암사 - 차량으로 약 20분거리",
+    "usageGuide": "- 고성 빌라드아야에서 고성 스테이지알로 상호명 변경\n- STAGE2 객실은 4인 기준 금액이며 2인 이용 시 할인 가능\n- 사전 문의 시 2인 할인가 적용 가능\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22시 이후 체크인 시 사전문의 필수\n※ 퇴실 시간 이후 1시간당 10,000원 추가 비용 발생(최대 2시간 / 선결제)\n※ 당일 예약 불가\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 20,000원, 아동 1인 20,000원, 유아 1인 20,000원\n(1박기준/현장결제)\n※ 별도 침구 세트 추가 시 1세트 1만원 비용 발생\n\n[부대시설]\n[카페]\n- 운영 시간 09:00~19:00 \n※ 현장 상황에 따라 이용 불가할 수 있음\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 엘리베이터 미보유\n\n- 펜션 바로 옆 가리비 맛집\n- 청간해수욕장 도보 1분 이내\n- 아야진해변 차량 3분\n- 천학정 차량 5분\n- 능파대 차량 7분\n- 속초관광수산시장 차량 17분\n- CU 청간해수욕장점 도보 1분\n- 솔마루마트 차량 1분\n\n[주차장]\n- 주차장 보유\n- 주차 대수: 객실당 1대까지 가능 (여유)\n- 전기차 충전기 미보유\n\n[교통편]\n※ 네비게이션에 아래 주소를 입력해주세요.\n\n- 지번 주소 : 강원 고성군 토성면 청간리 1-2\n- 도로명 주소 : 강원 고성군 토성명 아야진해변길 25\n\n※ 주변 관광지가 가까워요\n1. 청간정 - 차량으로 약 2분거리\n2. 아야진해변 - 차량으로 약 3분거리\n3. 천학정 - 차량으로 약 5분거리\n4. 능파대 - 차량으로 약 7분거리\n5. 화암사 - 차량으로 약 20분거리",
     "reservationGuide": "- 고성 빌라드아야에서 고성 스테이지알로 상호명 변경\n- STAGE2 객실은 4인 기준 금액이며 2인 이용 시 할인 가능\n- 사전 문의 시 2인 할인가 적용 가능",
     "province": "도/시",
     "city": "시/군/구",
@@ -128,8 +128,8 @@
             "blockId": null
           },
           {
-            "id": "01a24000-d2ad-75e4-b2ac-35606c1f361b",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24000-c8fa-7a98-85c3-b181581755ca/main/1796370124921-9bacrkb50q.webp",
+            "id": "01a2ca39-ba2b-7bb7-bcec-8108184009b5",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24000-c8fa-7a98-85c3-b181581755ca/main/1798689110092-1epy1ntywh.webp",
             "sortOrder": 1,
             "description": "",
             "isSelected": true,
@@ -351,7 +351,7 @@
           {
             "id": "cb56d016-b6ff-4c41-bd50-24cb276f147f",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/VrKH70FQxAbv.jpg",
-            "sortOrder": 1,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -361,7 +361,7 @@
           {
             "id": "f709dbfe-847b-4672-8820-8db1b6510f18",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/Q9ZqFOKhBzMa.jpg",
-            "sortOrder": 2,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -369,7 +369,7 @@
           {
             "id": "c253ae10-3b7b-483b-8912-79ea7cc18c78",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/dcsp3FB8o9K5.jpg",
-            "sortOrder": 3,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -377,7 +377,7 @@
           {
             "id": "700d9ad3-eb9f-4b83-85bc-910333a7e486",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/VIcNmP3MQb5W.jpg",
-            "sortOrder": 4,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -385,7 +385,7 @@
           {
             "id": "b1a55875-33d2-456b-b567-c356f2ba39f7",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/lxMkTDvQ7mO8.jpg",
-            "sortOrder": 5,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -393,7 +393,7 @@
           {
             "id": "d46131a5-12a9-430f-821d-0ede8e48701e",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/42YBWwx0pA8I.jpg",
-            "sortOrder": 6,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -401,7 +401,7 @@
           {
             "id": "ae888bf0-0634-48dd-a97b-e4f7728c10c7",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/v7dsJfrN61bU.jpg",
-            "sortOrder": 7,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -409,7 +409,7 @@
           {
             "id": "ef59d025-e6b9-40a2-b57a-efd76c0e1093",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/3pBVqNOx0ACK.jpg",
-            "sortOrder": 8,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -417,7 +417,7 @@
           {
             "id": "1802c30f-4654-4eba-b91a-393919541872",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/BxTaqyZKow4O.jpg",
-            "sortOrder": 9,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
